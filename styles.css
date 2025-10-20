@@ -23,6 +23,8 @@ nav {
     gap: 30px;
     align-items: center;
     padding-right: 20px;
+    position: relative;
+    z-index: 2;
 }
 
 nav.menu a,
@@ -85,6 +87,8 @@ main {
 }
 
 .button {
+    height: 50px;
+    width: 60%;
     margin-top: 10px;
     padding: 10px;
     border-radius: 10px;
@@ -182,4 +186,51 @@ footer {
     background-color: rgba(34, 34, 34, 1);
     z-index: 1;
     border-top: 2px solid #fff;
+}
+
+
+@media (min-width: 350px) and (max-width: 720px) {
+    .container {
+        width: 100%;
+        gap: 0;
+    }
+
+    .efect-container {
+        width: 50%;
+    }
+
+    .container-profile-card {
+        display: block;
+        margin-bottom: 50px;
+    }
+
+    .about-profile {
+        margin: 20px 0 0;
+    }
+
+    .button {
+        width: 70%;
+        height: 50px;
+        margin-top: 20px;
+    }
+
+    .container-redes-cards {
+        display: block;
+        background-color: #222;
+    }
+
+    .content-wrapper {
+        margin: 20px;
+        height: 100%;
+    }
+
+    .icone-redes {
+        width: 60px;
+        height: 60px;
+
+    }
+
+    .name-redes {
+        width: 70%;
+    }
 }
